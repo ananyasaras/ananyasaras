@@ -55,4 +55,4 @@ The two projects compose: the pipeline deploys onto the Auto Scaling group that 
 
 
 
-📫 **Open to opportunities.** Email me at [ananyasaras050666@gmail.com](mailto:ananyasaras050666@gmail.com)
+📫 **Open to opportunities.** 
