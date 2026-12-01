@@ -1,6 +1,6 @@
 # Ananya Saras
 
-**Software Engineer · Backend & Cloud** · B.Tech Data Science @ MIT Manipal (2028)
+**Software Engineer | Backend & Cloud** | B.Tech Data Science @ MIT Manipal (2028)
 
 *I build reliable backend systems and serverless cloud infrastructure, and I test them until they break.*
 
