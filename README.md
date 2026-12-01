@@ -6,7 +6,7 @@
 
 [![Email](https://img.shields.io/badge/Email-ananyasaras050666%40gmail.com-232F3E?style=flat-square&logo=gmail&logoColor=white)](mailto:ananyasaras050666@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ananya--saras-232F3E?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ananya-saras-244b1b37b/)
-[![AWS SAA](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/0690fb7d-9da6-490e-9c5e-e49233dfa1f1/linked_in_profile
+[![AWS SAA](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/0690fb7d-9da6-490e-9c5e-e49233dfa1f1/linked_in_profile)
 ---
 
 ## About
