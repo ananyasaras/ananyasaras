@@ -53,22 +53,6 @@ I'm a third-year Data Science undergraduate with a strong foundation in data str
 
 The two projects compose: the pipeline deploys onto the Auto Scaling group that the Terraform project provisions.
 
----
 
-## Certifications
-
-- ☁️ [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/0690fb7d-9da6-490e-9c5e-e49233dfa1f1/linked_in_profile)
-- ☁️ AWS Certified Cloud Practitioner
-- 🌐 Google Cloud Digital Leader
-- 🤖 Retrieval Augmented Generation (RAG), DeepLearning.AI
-- 📊 IBM Data Analysis Foundation
-
----
-
-## Community
-
-**Member, AWS Cloud Computing Club, MIT Manipal.** I work with other students on cloud projects, join workshops, and discuss architecture and deployment approaches.
-
----
 
 📫 **Open to opportunities.** Email me at [ananyasaras050666@gmail.com](mailto:ananyasaras050666@gmail.com)
