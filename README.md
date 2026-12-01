@@ -5,7 +5,7 @@
 *I build reliable backend systems and serverless cloud infrastructure, and I test them until they break.*
 
 [![Email](https://img.shields.io/badge/Email-ananyasaras050666@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ananyasaras050666@gmail.com)
-[LinkedIn](https://www.linkedin.com/in/ananya-saras-21n03m06/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ananya-saras-21n03m06/)
 [![AWS SAA](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/0690fb7d-9da6-490e-9c5e-e49233dfa1f1/linked_in_profile)
 
 ---
