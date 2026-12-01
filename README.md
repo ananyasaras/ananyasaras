@@ -12,7 +12,7 @@
 
 ## About
 
-I'm a third-year Data Science undergraduate with a strong foundation in data structures, algorithms and operating systems. I like problems where correctness matters: concurrency, delivery guarantees, failure recovery and cloud architecture.
+I'm a third-year Data Science undergraduate, I like problems where correctness matters: concurrency, delivery guarantees, failure recovery and cloud architecture.
 
 **AWS Certified** (Solutions Architect Associate, Cloud Practitioner)
 
